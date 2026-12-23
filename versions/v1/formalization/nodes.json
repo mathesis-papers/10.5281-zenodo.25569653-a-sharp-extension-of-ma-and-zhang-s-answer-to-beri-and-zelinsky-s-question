@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:beri-zelinsky-2025-norton-question-five-note:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "fca071cf48479747718d76e99737324269da6f70",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion5.lean"
+      },
+      "lineage": "collected:beri-zelinsky-2025-norton-question-five-note:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beri-zelinsky-2025-norton-question-five-note",
+      "scope": "in_scope",
+      "statement": "For real $c\\ge0$ and integers $n\\ge1$, let $K_c(n)$ be the least number\nof consecutive primes $p$, starting at the $n$th prime, for which the product\nof $p/(p-1)+c/p^2$ exceeds two. Let $\\rho$ be the positive root of\n$8x^2+358x-225=0$. Then\n\\[\n K_c(n)<K_0(n)\\ \\text{for every }n\\ge1\n \\quad\\Longleftrightarrow\\quad c>\\rho .\n\\]\nAt $c=\\rho$ the sole exception to strict inequality is $n=2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products",
+      "toolchain": null,
+      "version": 1,
+      "work": "beri-zelinsky-2025-norton-question-five-note"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:beri-zelinsky-2025-norton-question-five-note:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "fca071cf48479747718d76e99737324269da6f70",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion5.lean"
+      },
+      "lineage": "collected:beri-zelinsky-2025-norton-question-five-note:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "beri-zelinsky-2025-norton-question-five-note",
+      "scope": "in_scope",
+      "statement": "Assign a real number $c_p\\ge0$ to each prime $p$, with $c_p\\ge8/13$\nfor $p\\ge5$. Starting at any prime, multiply over consecutive primes\nuntil the product strictly exceeds two. Using $p/(p-1)+c_p/p^2$\ninstead of $p/(p-1)$ saves at least one factor at every start if and only if\n\\[\n c_2>0\\qquad\\text{and}\\qquad\n \\left(\\frac32+\\frac{c_3}{9}\\right)\n \\left(\\frac54+\\frac{c_5}{25}\\right)>2 .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products",
+      "toolchain": null,
+      "version": 1,
+      "work": "beri-zelinsky-2025-norton-question-five-note"
+    }
+  ]
+}

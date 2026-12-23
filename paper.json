@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 64894,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d5908c24cd661ac14ec14d2e4339e34887645513d379e9f5adac19b11158da89",
+      "sha256": "d5908c24cd661ac14ec14d2e4339e34887645513d379e9f5adac19b11158da89"
+    },
+    "source": {
+      "bytes": 5778,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "a3977c2dbff38ed4e32c9449d4539350634b566ce2b35336aee1a3970720119e",
+      "sha256": "a3977c2dbff38ed4e32c9449d4539350634b566ce2b35336aee1a3970720119e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We sharpen Ma and Zhang's affirmative answer (30 November 2026, Proposition 3, doi:10.5281/zenodo.24673855) to Beri and Zelinsky's Question 5 (arXiv:2505.08160v2, §2, p. 8) by bounding the total correction with weighted Cauchy–Schwarz and counting residues modulo 30. Starting at any prime, replace each factor p/(p−1) by p/(p−1)+c/p². For c ≥ 0, the product first exceeds two strictly earlier at every start if and only if c exceeds the positive root of 8c²+358c−225=0. The start at three determines this root.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "fca071cf48479747718d76e99737324269da6f70",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion5.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 64894,
+      "sha256": "d5908c24cd661ac14ec14d2e4339e34887645513d379e9f5adac19b11158da89",
+      "url": "/api/v1/collected-papers/beri-zelinsky-2025-norton-question-five-note/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T14:25:31.676586896Z",
+    "record": "beri-zelinsky-2025-norton-question-five-note",
+    "repository_name": "10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question",
+    "source": {
+      "bytes": 5778,
+      "sha256": "a3977c2dbff38ed4e32c9449d4539350634b566ce2b35336aee1a3970720119e",
+      "url": "/api/v1/collected-papers/beri-zelinsky-2025-norton-question-five-note/files/source?version=1"
+    },
+    "title": "A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T14:25:31.676586896Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "beri-zelinsky-2025-norton-question-five-note"
+  }
+}

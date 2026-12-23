@@ -1,21 +1,27 @@
-# Mathesis paper template
+# A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+We sharpen Ma and Zhang's affirmative answer (30 November 2026, Proposition 3, doi:10.5281/zenodo.24673855) to Beri and Zelinsky's Question 5 (arXiv:2505.08160v2, §2, p. 8) by bounding the total correction with weighted Cauchy–Schwarz and counting residues modulo 30. Starting at any prime, replace each factor p/(p−1) by p/(p−1)+c/p². For c ≥ 0, the product first exceeds two strictly earlier at every start if and only if c exceeds the positive root of 8c²+358c−225=0. The start at three determines this root.
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 1
+- Mathesis record: [beri-zelinsky-2025-norton-question-five-note](https://mathesis-omega-research.apps.chrono-ai.fun/papers/beri-zelinsky-2025-norton-question-five-note?version=1)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/beri-zelinsky-2025-norton-question-five-note?version=1
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion5.lean) | No public receipt |
+| Corollary (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion5.lean) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.

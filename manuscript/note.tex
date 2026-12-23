@@ -1,0 +1,217 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Prime products; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A sharp extension of Ma and Zhang's answer to\\
+Beri and Zelinsky's Question 5 on prime products}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We sharpen Ma and Zhang's affirmative answer (30 November 2026,
+\cite[Prop.~3]{MZ}) to Beri and Zelinsky's Question~5
+(arXiv:2505.08160v2, \S2, p.~8) by bounding the total correction
+with weighted Cauchy--Schwarz and counting residues modulo 30.
+Starting at any prime, replace each factor $p/(p-1)$ by $p/(p-1)+c/p^2$.
+For $c\ge0$, the product first exceeds two strictly earlier at every start
+if and only if $c$ exceeds the positive root of $8c^2+358c-225=0$.
+The start at three determines this root.
+\end{abstract}
+
+\section{The question and the sharp coefficient}
+Beri and Zelinsky \cite[\S2, p.~8]{BZ} ask
+\begin{quote}
+\textquotedblleft Question 5. Is $a(n)>KS(n)$ for all $n$?\textquotedblright
+\end{quote}
+The answer is yes under the factorwise convention below.
+Ma and Zhang \cite[\S2, Prop.~3, pp.~2--3]{MZ} proved this using
+explicit prime estimates and a finite calculation for starts below 1000.
+Their asymptotic formula \cite[Thm.~1]{MZ} gives strict separation
+eventually for each fixed positive quadratic coefficient.
+We determine which coefficients work from the very first prime.
+The key is to compare the total correction with the cost of deleting
+the last ordinary factor.
+
+Let $P_r$ denote the $r$th prime, with $P_1=2$. For positive integers $n,k$
+and real $c\ge0$, write
+\[
+ F_{n,c}(k)=\prod_{r=n}^{n+k-1}
+ \left(\frac{P_r}{P_r-1}+\frac{c}{P_r^2}\right),\qquad
+ K_c(n)=\min\{k\ge1:F_{n,c}(k)>2\}.
+\]
+The minimum exists. Expanding the geometric series in
+$\prod_{p\le x}(1-1/p)^{-1}$ over primes gives at least
+$\sum_{j=1}^{\lfloor x\rfloor}1/j$ by unique factorization.
+Removing a fixed prefix preserves divergence, and the corrections are nonnegative.
+
+For $n\ge2$, $a(n)=K_0(n)$ is Norton's length \cite[p.~366, (3)]{N}.
+For these starts every ordinary product has odd numerator and cannot equal two.
+We include $n=1$ using the strict crossing in \cite[p.~7, (11)]{BZ}. In (12) on p.~8 the upper index still reads
+$n+a(n)-1$ and the summand $1/P_r^2$ has no grouping parentheses.
+Following \cite[Lemma~4, p.~5, and (9), p.~7]{BZ} and
+\cite[\S1]{MZ}, we vary the length and put the correction inside each
+factor. Thus $KS(n)=K_1(n)$ and $K_c(n)$ is the quadratic case of
+\cite[p.~9, (14)]{BZ}. This gives $KS(3)=6$ in place of the printed
+5, as computed in \cite[\S3, p.~3]{MZ}.
+
+\begin{theorem}
+For real $c\ge0$ and integers $n\ge1$, let $K_c(n)$ be the least number
+of consecutive primes $p$, starting at the $n$th prime, for which the product
+of $p/(p-1)+c/p^2$ exceeds two. Let $\rho$ be the positive root of
+$8x^2+358x-225=0$. Then
+\[
+ K_c(n)<K_0(n)\ \text{for every }n\ge1
+ \quad\Longleftrightarrow\quad c>\rho .
+\]
+At $c=\rho$ the sole exception to strict inequality is $n=2$.
+\end{theorem}
+
+\section{Proof of the coefficient bound}
+\begin{proof}
+For the start at three the ordinary products of lengths two and three
+are $15/8$ and $35/16$. Since
+\[
+ 1800\bigl(F_{2,c}(2)-2\bigr)
+ =1800\left[\left(\frac32+\frac c9\right)
+ \left(\frac54+\frac c{25}\right)-2\right]=8c^2+358c-225,
+\]
+this start requires precisely $c>\rho$. At $c=\rho$ the first two factors multiply to exactly two, so $K_\rho(2)=3$.
+
+The polynomial is increasing on $[0,\infty)$ and changes sign between
+$d=8/13$ and $1$. For the other starts we prove strict separation already at $d$.
+Increasing $c$ can only shorten the required length or leave it unchanged. At two the first factor increases from two to $2+d/4$.
+At five, multiplying over $5,7,11,13,17,19$ gives
+\[
+ F_{3,0}(6)=\frac{323323}{165888}<2,\qquad
+ F_{3,d}(6)>\frac{203}{100}.
+\]
+
+Now suppose $P_n\ge7$. Put $k=K_0(n)$ and $B=P_{n+k-1}$.
+All sums and products indexed by $q$ run over the $k$ primes from $P_n$
+through $B$. We have $k\ge2$ since $P_n/(P_n-1)<2$. The product over all primes from 7 through 59 is
+\[
+ \prod_{\substack{7\le p\le59\\p\ {\rm prime}}}\frac{p}{p-1}
+ =\frac{95993978542907}{48157949952000}<2.
+\]
+Any block starting at or above 7 and ending below 61 is a subproduct,
+so $B\ge61$.
+For $w_q=\log(q/(q-1))$ and $u_q=(q-1)/q^3$ we have
+\[
+ \frac{F_{n,d}(k-1)}{F_{n,0}(k)}
+ =\frac{\prod_q(1+d u_q)}{B/(B-1)+d/B^2}
+ \ge\frac{1+d\sum_q u_q}{B/(B-1)+d/B^2}.
+\]
+We show that $d\sum_q u_q>1/(B-2)$, which exceeds
+$1/(B-1)+d/B^2$ since $d<1$.
+
+By minimality and $\log(1+x)\le x$ for $x>0$, $W=\sum_q w_q$ satisfies
+\[
+ \frac{69}{100}<\log 2<W\le\log 2+\frac1{B-1}<\frac34.
+\]
+Indeed $\log 2=2\int_0^{1/3}(1-t^2)^{-1}\,dt>2(1/3+1/81)$,
+and $e^{7/10}>2$ by the terms through degree three.
+Cauchy--Schwarz on $[q-1,q]$ gives
+$w_q^2=(\int_{q-1}^q t^{-1}\,dt)^2\le\int_{q-1}^q t^{-2}\,dt=1/(q(q-1))$. Consequently
+\[
+ \frac{w_q^2}{u_q}\le\left(1+\frac1{q-1}\right)^2
+ \le 1+\frac{13}{6(q-1)}
+ \le 1+\frac{91}{36}w_q,
+\]
+using $q\ge7$ and $w_q\ge1/q$.
+Thus $\sum_q w_q^2/u_q\le k+91W/36<k+2$. A second
+application of Cauchy--Schwarz yields
+$W^2\le(\sum_q u_q)(\sum_q w_q^2/u_q)$.
+
+Every prime counted by $k$ lies in one of the residue classes $1,7,11,13,17,19,23,29$ modulo 30.
+Write $B=30m+r$ with $0\le r<30$. The $m$ complete blocks contain
+$8m$ positive integers in these classes. The last block contains at most
+$4r/15+1$, since the $j$th listed residue is at least $15(j-1)/4$.
+The total is at most $4B/15+1$.
+Both 1 and 49 are counted and neither is prime. Hence $k\le4B/15-1$ and
+\[
+ d\sum_q u_q>\frac{(8/13)(69/100)^2}{4B/15+1}>\frac1{B-2}.
+\]
+For the last inequality, $(8/13)(69/100)^2(B-2)-(4B/15+1)$
+is increasing and equals $947/48750$ at $B=61$.
+This proves $F_{n,d}(k-1)>F_{n,0}(k)>2$.
+\end{proof}
+
+\section{Consequences}
+The proof also allows the coefficient to vary with the prime.
+
+\begin{corollary}
+Assign a real number $c_p\ge0$ to each prime $p$, with $c_p\ge8/13$
+for $p\ge5$. Starting at any prime, multiply over consecutive primes
+until the product strictly exceeds two. Using $p/(p-1)+c_p/p^2$
+instead of $p/(p-1)$ saves at least one factor at every start if and only if
+\[
+ c_2>0\qquad\text{and}\qquad
+ \left(\frac32+\frac{c_3}{9}\right)
+ \left(\frac54+\frac{c_5}{25}\right)>2 .
+\]
+\end{corollary}
+\begin{proof}
+At two and three the ordinary lengths are two and three, respectively,
+so the two conditions are necessary and sufficient for these starts.
+From five onwards each corrected product dominates the one with
+constant coefficient $8/13$, which suffices by the proof of Theorem~1.
+\end{proof}
+
+\paragraph{Relation to the source questions.}
+Taking $c_p=1$ for all primes recovers the answer to Question~5
+\cite[Prop.~3]{MZ}. The saving of one prime is sharp since the
+ordinary products starting at two are $2,3$ at lengths one and two,
+whereas the corrected first factor is $9/4$.
+For the related Question~6, Ma and Zhang \cite[Cor.~2]{MZ} gave a written proof of $a(n)-KS(n)\sim n$. As they observe in \cite[\S3]{MZ}, adding
+$c/p^\alpha$ for any real $\alpha$ and $c>0$ cannot increase the
+required length. Thus the sets in Questions~13 and~14 of
+\cite[p.~9]{BZ}, both defined using $>a(n)$, are empty.
+The quadratic bound does not decide equality for the smaller correction
+$1/p^4$ in Question~12.
+
+\paragraph{Formal scope.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion5.lean#L612}{\texttt{BeriZelinskyQuestion5.ks\_lt\_a}}
+proves $K_1(n)<K_0(n)$ for every $n\ge1$.
+The \href{https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion6.lean#L31}{product definitions}
+use the zero-based prime index $n-1$ with truncated subtraction.
+The formal statement also includes $n=0$, which repeats $n=1$.
+In that file, \href{https://github.com/the-omega-institute/trureturing/blob/fca071cf48479747718d76e99737324269da6f70/D5/S3/Arith/Abundancy/BeriZelinskyQuestion6.lean#L896}{\texttt{BeriZelinskyQuestion6.result}} proves that
+$a(n)-KS(n)$ tends to infinity. Theorem~1 and Corollary~2 here have written proofs, including exact products at the small primes.
+
+\begin{thebibliography}{9}
+\bibitem{BZ} Satvik Beri and Joshua Zelinsky,
+\emph{On near superperfect numbers, the Goormaghtigh conjecture, and Mertens' theorem},
+\href{https://arxiv.org/pdf/2505.08160v2}{arXiv:2505.08160v2} (2025).
+\bibitem{MZ} Haobo Ma and Wenlin Zhang,
+\emph{Beri and Zelinsky's questions on the Norton and Kalita--Saikia thresholds},
+version 2, 30 November 2026.
+\href{https://doi.org/10.5281/zenodo.24673855}{doi:10.5281/zenodo.24673855}.
+\bibitem{N} Karl K. Norton,
+\emph{Remarks on the number of factors of an odd perfect number},
+Acta Arithmetica \textbf{6} (1961), 365--374.
+\href{https://doi.org/10.4064/aa-6-4-365-374}{doi:10.4064/aa-6-4-365-374}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

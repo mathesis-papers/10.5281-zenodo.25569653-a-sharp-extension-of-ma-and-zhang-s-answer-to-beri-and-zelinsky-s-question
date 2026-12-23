@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A sharp extension of Ma and Zhang's answer to Beri and Zelinsky's Question 5 on prime products"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-23"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/beri-zelinsky-2025-norton-question-five-note?version=1"
+license: "CC-BY-4.0"

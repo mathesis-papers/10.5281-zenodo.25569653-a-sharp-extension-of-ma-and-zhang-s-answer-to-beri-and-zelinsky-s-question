@@ -1,0 +1,1 @@
+Build note.tex with Tectonic 0.17.0 using "tectonic note.tex", or run "pdflatex note.tex" twice. The bibliography is embedded. Theorem 1 is proved in the text. The linked Lean theorem covers the coefficient 1.
